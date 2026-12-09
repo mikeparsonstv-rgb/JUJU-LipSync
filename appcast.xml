@@ -7,6 +7,23 @@
     <language>en</language>
     <!-- ITEMS -->
     <item>
+      <title>Version 0.9.2 (3)</title>
+      <pubDate>Wed, 09 Dec 2026 15:48:52 GMT</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>0.9.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>JUJU LipSync 0.9.2</h3>
+<ul>
+<li>The repair no longer paints over what is in front of the face or beside it. A shirt or a hand-held garment passing in front of the mouth, and the backdrop beside a face in profile, stay exactly as photographed; before, a darker or paler patch could appear there.</li>
+<li>The new mouth meets the original picture with a softer edge, and that edge follows the picture from frame to frame instead of being worked out again on each one.</li>
+<li>When the new mouth sits further back than the actor&#x27;s own (lips pushed forward for an &quot;oo&quot; in the original), the actor&#x27;s own lips are no longer left in front of the new ones.</li>
+<li>A jaw that opens lower than the actor&#x27;s is no longer cut short by the original chin line.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/mikeparsonstv-rgb/JUJU-LipSync/releases/download/v0.9.2-3/JUJU-LipSync-0.9.2-3.zip" type="application/octet-stream" sparkle:edSignature="n+58x+8lDEqbEJHou57VhdpsWsOSakcx/bPa0p2vphTEUXZykOEx2MZ/pBZlNy7SuYfUQuXO9KeSO/MeF5BiDw==" length="5320097"/>
+    </item>
+    <item>
       <title>Version 0.9.1 (2)</title>
       <pubDate>Thu, 26 Nov 2026 21:16:49 GMT</pubDate>
       <sparkle:version>2</sparkle:version>
